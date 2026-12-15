@@ -1,5 +1,17 @@
 # Changelog
 
+## [0.5.1](https://github.com/raynorpat/itsaplan/compare/v0.5.0...v0.5.1) (2026-12-15)
+
+
+### Bug Fixes
+
+* **web:** ask for a fresh sign-in when adding a passkey on an old session ([6f7fd12](https://github.com/raynorpat/itsaplan/commit/6f7fd1247e96ace3a903a26e3da5398f09366595))
+
+
+### CI
+
+* name the release branch in full so the first release can create it ([3a44c8f](https://github.com/raynorpat/itsaplan/commit/3a44c8f099f40bd66e547f7669f103d59e711dcd))
+
 ## [0.5.0](https://github.com/raynorpat/itsaplan/compare/v0.4.0...v0.5.0) (2026-11-26)
 
 
