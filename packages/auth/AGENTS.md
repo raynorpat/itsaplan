@@ -261,6 +261,13 @@ credential binds to — derived from the first `APP_URL` entry, overridable with
 the `passkey` table, which is mapped in the drizzle adapter's `schema`. localhost is a
 secure context, so passkeys work over http in dev.
 
+Registering a passkey requires a fresh session: the plugin's `freshSessionMiddleware`
+answers `403 SESSION_NOT_FRESH` when the session was created more than `session.freshAge`
+ago (better-auth default: one day; refreshing a session does not reset its creation
+time). The Security page handles that code by asking the user to sign in again. Keep
+`freshAge` at its default — setting it to `0` also turns off the check on the other
+sensitive endpoints that use it.
+
 ## Google sign-in
 
 The credentials come from `GOOGLE_CLIENT_ID` and `GOOGLE_CLIENT_SECRET`; Google sign-in is
